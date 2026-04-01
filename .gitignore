@@ -1,0 +1,27 @@
+# ── 个人数据（永远不提交）────────────────────────────────────────
+vault/
+ai_kb.db
+
+# ── 本地配置（复制 config.yaml.example 后自行修改）────────────────
+config.yaml
+
+# ── Python 构建产物 ────────────────────────────────────────────────
+ai_kb.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg
+*.egg-link
+.eggs/
+
+# ── 开发工具 / 系统 ────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.env

@@ -1,0 +1,40 @@
+# ai-kb 配置模板
+# 使用方法：复制此文件为 config.yaml，按需修改
+#   cp config.yaml.example config.yaml
+
+# Claude Code 数据目录（通常不需要改）
+claude_dir: ~/.claude/projects
+
+# 知识库存储路径（Obsidian vault 根目录）
+vault_path: ~/ai-kb/vault
+
+# SQLite 索引位置
+db_path: ~/ai-kb/ai_kb.db
+
+claude_api:
+  # 留空则自动从 ~/.claude/settings.json 读取 apiKeyHelper 和 base_url
+  api_key_helper: ""
+  # 用于分析的模型（轻量任务推荐 haiku，节省成本）
+  model: claude-haiku-4-5-20251001
+  # 留空使用官方 API；企业用户填写内部网关地址
+  base_url: ""
+
+sync:
+  # 是否在 sync 时写入完整对话内容（false 则只写摘要）
+  include_full_conversation: true
+  # 每个会话最多保留消息数（避免超长对话占用太多空间）
+  max_messages: 200
+
+context:
+  # context 命令最多展示几条相关历史
+  max_results: 5
+  # 相关度阈值（0.0-1.0，低于此值不展示）
+  min_relevance: 0.3
+  # 自动模式（hook 触发）下无结果时是否静默
+  auto_silent_on_empty: true
+
+tags:
+  # 自动生成的标签数量
+  count: 4
+  # 标签语言：zh（中文）或 en（英文）
+  language: zh
